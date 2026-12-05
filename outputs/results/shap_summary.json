@@ -1,0 +1,49 @@
+{
+    "model": "Stacking Ensemble (LR + NB + CatBoost)",
+    "sample_size": 500,
+    "top_10_features": [
+        {
+            "Feature": "EXT_SOURCE_3",
+            "Mean_Absolute_SHAP": 0.037401578738603364
+        },
+        {
+            "Feature": "EXT_SOURCE_2",
+            "Mean_Absolute_SHAP": 0.03516663413802649
+        },
+        {
+            "Feature": "NAME_FAMILY_STATUS_Married",
+            "Mean_Absolute_SHAP": 0.024899306915956005
+        },
+        {
+            "Feature": "CODE_GENDER_F",
+            "Mean_Absolute_SHAP": 0.021119904716790223
+        },
+        {
+            "Feature": "AMT_GOODS_PRICE",
+            "Mean_Absolute_SHAP": 0.021046388265840394
+        },
+        {
+            "Feature": "AMT_REQ_CREDIT_BUREAU_YEAR",
+            "Mean_Absolute_SHAP": 0.019283103476074714
+        },
+        {
+            "Feature": "EMERGENCYSTATE_MODE_missing",
+            "Mean_Absolute_SHAP": 0.016421267280146534
+        },
+        {
+            "Feature": "NAME_TYPE_SUITE_Unaccompanied",
+            "Mean_Absolute_SHAP": 0.015436899575837987
+        },
+        {
+            "Feature": "NAME_INCOME_TYPE_Working",
+            "Mean_Absolute_SHAP": 0.013945874775668075
+        },
+        {
+            "Feature": "NAME_EDUCATION_TYPE_Secondary / secondary special",
+            "Mean_Absolute_SHAP": 0.013657700765854899
+        }
+    ],
+    "mean_abs_shap": 0.002547789937502664,
+    "base_value": 0.434315031265336,
+    "stability_mean_rank_correlation": 0.8962808202356722
+}

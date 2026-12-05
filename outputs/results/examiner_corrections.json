@@ -1,0 +1,286 @@
+{
+  "meta_and_comparable_gaps": {
+    "meta_learner": {
+      "intercept": -3.895839144289063,
+      "weights": {
+        "lr": 1.976372410507467,
+        "nb": -0.06446155746255532,
+        "cat": 7.023360654058048
+      }
+    },
+    "gaps": {
+      "Logistic regression": {
+        "train_auc_unresampled": 0.7402050216969732,
+        "test_auc": 0.7439848759848068,
+        "gap_comparable": -0.0037798542878335617,
+        "train_auc_smote": 0.7710311033683879,
+        "gap_as_reported": 0.02704622738358109
+      },
+      "XGBoost (original)": {
+        "train_auc_unresampled": 0.7134014045263088,
+        "test_auc": 0.7082188036906405,
+        "gap_comparable": 0.0051826008356683495,
+        "train_auc_smote": 0.9737112908961565,
+        "gap_as_reported": 0.265492487205516
+      },
+      "XGBoost (regularised)": {
+        "train_auc_unresampled": 0.6863163784756735,
+        "test_auc": 0.6901643244192954,
+        "gap_comparable": -0.003847945943621922,
+        "train_auc_smote": 0.965481367863801,
+        "gap_as_reported": 0.2753170434445056
+      },
+      "CatBoost (original)": {
+        "train_auc_unresampled": 0.7275797728625201,
+        "test_auc": 0.7321107528425035,
+        "gap_comparable": -0.004530979979983418,
+        "train_auc_smote": 0.9755799132864431,
+        "gap_as_reported": 0.24346916044393963
+      },
+      "CatBoost (regularised)": {
+        "train_auc_unresampled": 0.7326183863213854,
+        "test_auc": 0.737933143166337,
+        "gap_comparable": -0.005314756844951529,
+        "train_auc_smote": 0.9761275006777721,
+        "gap_as_reported": 0.23819435751143514
+      },
+      "Voting ensemble": {
+        "train_auc_unresampled": 0.6940639889844971,
+        "test_auc": 0.7008086283135795,
+        "gap_comparable": -0.006744639329082425,
+        "train_auc_smote": 0.9220640480959289,
+        "gap_as_reported": 0.22125541978234942
+      },
+      "Stacking ensemble": {
+        "train_auc_unresampled": 0.7457553309607102,
+        "test_auc": 0.7492005145359909,
+        "gap_comparable": -0.0034451835752806748,
+        "train_auc_smote": 0.9772795201833974,
+        "gap_as_reported": 0.22807900564740646
+      }
+    },
+    "reconstruction_verified": true
+  },
+  "metrics_and_cis": {
+    "metrics": [
+      {
+        "model": "Logistic regression",
+        "auc": 0.7439848759848068,
+        "pr_auc": 0.22494170424578686,
+        "ks": 0.36237385566096286,
+        "gini": 0.48796975196961356,
+        "brier": 0.1984129186188679,
+        "mean_pred_prob": 0.40497591287224705
+      },
+      {
+        "model": "XGBoost (original)",
+        "auc": 0.7082188036906405,
+        "pr_auc": 0.17291593294858618,
+        "ks": 0.30786970108813266,
+        "gini": 0.416437607381281,
+        "brier": 0.08854109793901443,
+        "mean_pred_prob": 0.20722295343875885
+      },
+      {
+        "model": "XGBoost (regularised)",
+        "auc": 0.6901643244192954,
+        "pr_auc": 0.15892010824709854,
+        "ks": 0.2826209765717553,
+        "gini": 0.38032864883859085,
+        "brier": 0.12289385497570038,
+        "mean_pred_prob": 0.3005880117416382
+      },
+      {
+        "model": "CatBoost (original)",
+        "auc": 0.7321107528425035,
+        "pr_auc": 0.20735692990254634,
+        "ks": 0.3455014561764678,
+        "gini": 0.464221505685007,
+        "brier": 0.07236035692031086,
+        "mean_pred_prob": 0.13280143908126382
+      },
+      {
+        "model": "CatBoost (regularised)",
+        "auc": 0.737933143166337,
+        "pr_auc": 0.21476872565299046,
+        "ks": 0.3535379514823012,
+        "gini": 0.4758662863326739,
+        "brier": 0.07030289012461242,
+        "mean_pred_prob": 0.11337091354501912
+      },
+      {
+        "model": "Voting ensemble",
+        "auc": 0.7008086283135795,
+        "pr_auc": 0.20900818946945188,
+        "ks": 0.2961000055680007,
+        "gini": 0.40161725662715897,
+        "brier": 0.17117052261925486,
+        "mean_pred_prob": 0.3479683752094678
+      },
+      {
+        "model": "Stacking ensemble",
+        "auc": 0.7492005145359909,
+        "pr_auc": 0.23038671534135358,
+        "ks": 0.3704719409633752,
+        "gini": 0.4984010290719818,
+        "brier": 0.07069517184396398,
+        "mean_pred_prob": 0.10934555127669383
+      }
+    ],
+    "calibration_stacking": {
+      "bin_mean_predicted": [
+        0.02748412507429993,
+        0.0345166965926244,
+        0.04157485706744943,
+        0.049953083842376865,
+        0.060779048066538784,
+        0.07519540128363196,
+        0.09592811063537517,
+        0.12964818024697505,
+        0.19115043351635383,
+        0.3872016043886789
+      ],
+      "bin_observed_rate": [
+        0.0147943423833523,
+        0.021463414634146343,
+        0.02861788617886179,
+        0.034796747967479676,
+        0.049097707689806536,
+        0.0624390243902439,
+        0.08227642276422764,
+        0.10650406504065041,
+        0.1456910569105691,
+        0.26158348236059176
+      ]
+    },
+    "bootstrap": {
+      "Stacking ensemble": {
+        "auc": 0.7492005145359909,
+        "ci_lo": 0.7422642189223898,
+        "ci_hi": 0.7561310792818088
+      },
+      "Logistic regression": {
+        "auc": 0.7439848759848068,
+        "ci_lo": 0.7367796211623903,
+        "ci_hi": 0.7513850987786777
+      },
+      "paired_difference": {
+        "mean": 0.005196277963343278,
+        "ci_lo": 0.00369039770070321,
+        "ci_hi": 0.006719970472549896,
+        "boot_p": 0.0
+      }
+    },
+    "test_prevalence": 0.08072776937710356
+  },
+  "resampling_experiment": [
+    {
+      "model": "CatBoost",
+      "condition": "SMOTE",
+      "train_auc_unresampled": 0.7424102405841011,
+      "test_auc": 0.7463094147625119,
+      "gap": -0.0038991741784107914
+    },
+    {
+      "model": "CatBoost",
+      "condition": "Class weights",
+      "train_auc_unresampled": 0.7570735600144642,
+      "test_auc": 0.7561495789426549,
+      "gap": 0.0009239810718093544
+    },
+    {
+      "model": "CatBoost",
+      "condition": "No treatment",
+      "train_auc_unresampled": 0.7569332963712008,
+      "test_auc": 0.7572731893782496,
+      "gap": -0.0003398930070488415
+    },
+    {
+      "model": "XGBoost",
+      "condition": "SMOTE",
+      "train_auc_unresampled": 0.6874815089142757,
+      "test_auc": 0.6914238076097934,
+      "gap": -0.003942298695517654
+    },
+    {
+      "model": "XGBoost",
+      "condition": "Class weights",
+      "train_auc_unresampled": 0.7426938056330106,
+      "test_auc": 0.740372921391051,
+      "gap": 0.002320884241959531
+    },
+    {
+      "model": "XGBoost",
+      "condition": "No treatment",
+      "train_auc_unresampled": 0.7431969684950498,
+      "test_auc": 0.7416704882103551,
+      "gap": 0.001526480284694709
+    },
+    {
+      "model": "Logistic regression",
+      "condition": "SMOTE",
+      "train_auc_unresampled": 0.7402050216969732,
+      "test_auc": 0.7439848759848068,
+      "gap": -0.0037798542878335617
+    },
+    {
+      "model": "Logistic regression",
+      "condition": "Class weights",
+      "train_auc_unresampled": 0.7482371711377025,
+      "test_auc": 0.7490969347603802,
+      "gap": -0.0008597636226777006
+    },
+    {
+      "model": "Logistic regression",
+      "condition": "No treatment",
+      "train_auc_unresampled": 0.7476007292482189,
+      "test_auc": 0.7491756170586301,
+      "gap": -0.001574887810411263
+    }
+  ],
+  "validation_selection": {
+    "validation_auc": {
+      "Candidate A: XGBoost + CatBoost": 0.7215465970907198,
+      "Candidate B: LR + CatBoost": 0.7408346922719432,
+      "Candidate C: LR + NB + CatBoost": 0.7414787143732716,
+      "Baseline: Logistic regression": 0.7353696296097194
+    },
+    "confirmation": {
+      "selected_model": "Candidate C: LR + NB + CatBoost",
+      "validation_auc": 0.7414787143732716,
+      "validation_threshold": 0.2,
+      "test_auc": 0.7491334242239096,
+      "test_recall_at_tau": 0.39959718026183283,
+      "test_precision_at_tau": 0.2352662160559706,
+      "test_f1_at_tau": 0.2961636065084341
+    }
+  },
+  "fairness": {
+    "auc_with_gender": 0.7492005145359909,
+    "auc_without_gender": 0.7472419106086873,
+    "auc_cost": 0.001958603927303626,
+    "threshold": 0.2,
+    "gender_columns_removed": [
+      "CODE_GENDER_F",
+      "CODE_GENDER_M"
+    ],
+    "disparate_impact": {
+      "with_gender": {
+        "approval_rate_female": 0.8933458248070807,
+        "approval_rate_male": 0.8055104574539204,
+        "disparate_impact_ratio": 1.1090431124020323,
+        "equal_opportunity_difference": -0.14611391085957176,
+        "tpr_female": 0.3367418899858956,
+        "tpr_male": 0.48285580084546736
+      },
+      "without_gender": {
+        "approval_rate_female": 0.8799832351273391,
+        "approval_rate_male": 0.833014993792379,
+        "disparate_impact_ratio": 1.0563834284916442,
+        "equal_opportunity_difference": -0.06740866441729865,
+        "tpr_female": 0.3684767277856135,
+        "tpr_male": 0.43588539220291217
+      }
+    }
+  }
+}
